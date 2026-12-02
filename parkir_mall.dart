@@ -1,5 +1,5 @@
 // Tugas Rutin 4: Sistem Parkir (versi 2: Parkir Mall, enum + static)
-// Nama: ................  NIM: ................
+// Nama: Ananda Syafika  NIM: 4241250006
 import 'dart:async';
 
 enum Jenis {
